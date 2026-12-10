@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لافتة تصريح عمل</title>
+<script>
+(function () {
+  var target = "https://tasreeh-app.pages.dev/";
+  var prefix = "/tasreeh";
+  var path = location.pathname;
+  if (path.indexOf(prefix) === 0) { path = path.slice(prefix.length); }
+  if (path === "") { path = "/"; }
+  location.replace(target.replace(/\/$/, "") + path + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://tasreeh-app.pages.dev/"></noscript>
+</head>
+<body style="font-family:system-ui;padding:24px;text-align:center">
+<p>جارٍ تحويلك إلى النظام…</p>
+<p><a href="https://tasreeh-app.pages.dev/">اضغط هنا لو لم يفتح تلقائياً</a></p>
+</body>
+</html>
